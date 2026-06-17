@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>Каталог | StreetWear Shop</title>
+
+<link rel="preconnect"
+href="https://fonts.googleapis.com">
+
+<link rel="preconnect"
+href="https://fonts.gstatic.com"
+crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+rel="stylesheet">
+
+<link rel="stylesheet"
+href="css/style.css">
+
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">
+
+StreetWear
+
+</div>
+
+<nav>
+
+<a href="index.html">
+
+Главная
+
+</a>
+
+<a href="catalog.html">
+
+Каталог
+
+</a>
+
+<a href="cart.html">
+
+Корзина
+
+(<span id="cartCounter">0</span>)
+
+</a>
+
+<a href="contacts.html">
+
+Контакты
+
+</a>
+
+</nav>
+
+</header>
+
+<section class="hero small-hero">
+
+<div class="hero-content">
+
+<h1>
+
+CATALOG
+
+</h1>
+
+<p>
+
+Hellstar • Amiri • Trapstar • Moose Knuckles
+
+</p>
+
+</div>
+
+</section>
+
+<div class="search-box">
+
+<input
+type="text"
+id="searchInput"
+placeholder="Поиск товара..."
+onkeyup="searchProducts()">
+
+</div>
+
+<section class="products">
+
+<div class="card">
+
+<img src="https://avatars.mds.yandex.net/get-goods_pic/10524012/hat2027de0a8b895823f8b82e0533a06ab5/orig">
+
+<h2>Hellstar Tee</h2>
+
+<p>69€</p>
+
+<button onclick="buyProduct('Hellstar Tee',69)">
+
+Купить
+
+</button>
+
+</div>
+
+<div class="card">
+
+<img src="https://avatars.mds.yandex.net/get-goods_pic/16313582/hat30696d38dbb0bf0174ebc6fab0ed5fc3/orig">
+
+<h2>Hellstar Hoodie</h2>
+
+<p>129€</p>
+
+<button onclick="buyProduct('Hellstar Hoodie',129)">
+
+Купить
+
+</button>
+
+</div>
+
+<div class="card">
+
+<img src="https://avatars.mds.yandex.net/get-goods_pic/11212328/hateb3f448280f9fbbf08ddeac9254b0e7e/orig">
+
+<h2>Amiri Core Hoodie</h2>
+
+<p>159€</p>
+
+<button onclick="buyProduct('Amiri Core Hoodie',159)">
+
+Купить
+
+</button>
+
+</div>
+
+<div class="card">
+
+<img src="https://avatars.mds.yandex.net/get-goods_pic/15377719/hat73c2e68370cbf076a610608bc0e299b8/orig">
+
+<h2>Amiri Tee</h2>
+
+<p>89€</p>
+
+<button onclick="buyProduct('Amiri Tee',89)">
+
+Купить
+
+</button>
+
+</div>
+
+<div class="card">
+
+<img src="https://avatars.mds.yandex.net/get-goods_pic/13846641/hatce69ace38130d164b8b722856cc6b551/orig">
+
+<h2>Moose Jacket</h2>
+
+<p>399€</p>
+
+<button onclick="buyProduct('Moose Jacket',399)">
+
+Купить
+
+</button>
+
+</div>
+
+<div class="card">
+
+<img src="https://avatars.mds.yandex.net/get-goods_pic/14607045/hat37c1bd620ebd8734eca3a0e8956a5539/orig">
+
+<h2>Moose Bomber</h2>
+
+<p>359€</p>
+
+<button onclick="buyProduct('Moose Bomber',359)">
+
+Купить
+
+</button>
+
+</div>
+
+<div class="card">
+
+<img src="https://basket-21.wbbasket.ru/vol3655/part365586/365586196/images/big/1.webp">
+
+<h2>Trapstar Tee</h2>
+
+<p>79€</p>
+
+<button onclick="buyProduct('Trapstar Tee',79)">
+
+Купить
+
+</button>
+
+</div>
+
+<div class="card">
+
+<img src="https://avatars.mds.yandex.net/get-goods_pic/16274806/hatdc738dc1ae5ec908bd386fa119df89a6/orig">
+
+<h2>Trapstar Hoodie</h2>
+
+<p>139€</p>
+
+<button onclick="buyProduct('Trapstar Hoodie',139)">
+
+Купить
+
+</button>
+
+</div>
+
+<div class="card">
+
+<img src="https://avatars.mds.yandex.net/get-mpic/16582226/2a0000019ce71e16a9f05e6e914418544911/orig">
+
+<h2>Broken Planet Tee</h2>
+
+<p>75€</p>
+
+<button onclick="buyProduct('Broken Planet Tee',75)">
+
+Купить
+
+</button>
+
+</div>
+
+<div class="card">
+
+<img src="https://avatars.mds.yandex.net/get-goods_pic/14198142/hat36245bff4678bf18dc0d91e57ae3c8a0/orig">
+
+<h2>Broken Planet Hoodie</h2>
+
+<p>135€</p>
+
+<button onclick="buyProduct('Broken Planet Hoodie',135)">
+
+Купить
+
+</button>
+
+</div>
+
+<div class="card">
+
+<img src="https://avatars.mds.yandex.net/get-mpic/15417456/2a0000019baba666e08a5ab52d80140d388f/450x600">
+
+<h2>Denim Tears Tee</h2>
+
+<p>85€</p>
+
+<button onclick="buyProduct('Denim Tears Tee',85)">
+
+Купить
+
+</button>
+
+</div>
+
+<div class="card">
+
+<img src="https://static.cdn.oskelly.ru/product/3711419/item-05996236-c624-4143-9a38-2738768d4181.jpg">
+
+<h2>Denim Tears Hoodie</h2>
+
+<p>149€</p>
+
+<button onclick="buyProduct('Denim Tears Hoodie',149)">
+
+Купить
+
+</button>
+
+</div>
+
+</section>
+
+<script src="js/products.js"></script>
+
+</body>
+
+</html>
